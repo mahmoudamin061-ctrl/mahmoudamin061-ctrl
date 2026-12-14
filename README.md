@@ -27,4 +27,4 @@ C++ · Python · TypeScript · React · SQL / PostgreSQL · Supabase · Arduino 
 ## Currently
 
 - Coursework in biomedical transducers, biomedical signal processing, medical imaging, and database systems for medical data
-- Freelance AI data evaluation — Arabic voice conversations and LLM evaluation
+
